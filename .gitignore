@@ -1,0 +1,19 @@
+# Obsidian - lokalny stan użytkownika (powoduje konflikty przy pracy w zespole)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+.obsidian/cache
+.obsidian/core-plugins-migration.json
+.obsidian/plugins/*/data.json
+
+# Kosz Obsidiana
+.trash/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
