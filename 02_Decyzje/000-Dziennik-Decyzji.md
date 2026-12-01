@@ -17,3 +17,5 @@ Tutaj zapisujemy **wszystkie ważniejsze ustalenia projektowe i techniczne**, ż
 | Data | Temat | Decyzja | Dlaczego (i co odrzuciliśmy) | Szczegóły |
 | --- | --- | --- | --- | --- |
 | 2026-12-01 | Narzędzie do notatek | Markdown + Git + Obsidian | Lekkie, wersjonowane, działa offline i na GitHubie; bez ciężkiego Worda/GDD | [001-Dokumentacja-w-Obsidian-i-Git.md](001-Dokumentacja-w-Obsidian-i-Git.md) |
+| 2026-12-01 | Gatunek i ton gry | Co-op *friend slop* + tajemnica („igła w stogu siana”) | Śmieszna, chaotyczna kooperacja na starcie dobrze kontrastuje z narastającą tajemnicą i horrorem mutacji | [00_Kompas-Gry.md](../00_Kompas-Gry.md) |
+| 2026-12-01 | Główny wskaźnik progresu | Poziom wypompowanej wody z jeziora | Jedna czytelna metryka napędza jednocześnie eksplorację dna, eskalację mutacji i postęp fabularny | [Poziom-Wody-i-Eksploracja-Jeziora.md](../01_Funkcjonalnosci/Poziom-Wody-i-Eksploracja-Jeziora.md) |
