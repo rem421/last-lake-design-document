@@ -1,0 +1,12 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "Cupertino",
+  "showRibbon": false,
+  "showViewHeader": false,
+  "nativeMenus": true,
+  "accentColor": "#3b344b",
+  "enabledCssSnippets": [
+    "encore-fix"
+  ],
+  "monospaceFontFamily": ""
+}

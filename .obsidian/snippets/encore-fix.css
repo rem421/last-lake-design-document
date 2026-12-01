@@ -1,0 +1,75 @@
+/* 0. CORE VARIABLES (Tweak these as you like!) */
+body {
+    --hypr-gap: 3px;       /* <--- GAP SIZE */
+    --hypr-radius: 11px;   /* <--- BORDER RADIUS */
+    
+    /* <--- SIDEBAR DARKENING (lower % = darker) */
+    --hypr-secondary-dark: color-mix(in srgb, var(--background-secondary) 65%, black); 
+    
+    --divider-width: var(--hypr-gap) !important; /* Sync native dividers with our gaps */
+    --divider-color: transparent !important;
+}
+
+/* 1. RESIZE HANDLES (Hidden by default, accent color on drag) */
+.workspace-leaf-resize-handle {
+    background: transparent !important;
+    border: none !important;
+}
+.workspace-leaf-resize-handle:active {
+    background: var(--interactive-accent) !important;
+}
+
+/* 2. CLEAN CONTAINER BACKGROUNDS */
+.workspace, .workspace-split, .workspace-leaf {
+    background: transparent !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Main app wrapper padding */
+.workspace {
+    padding: var(--hypr-gap) !important; 
+    box-sizing: border-box !important;
+}
+
+/* 3. THE MAGIC: TRANSPARENT BORDERS FOR GAPS (Every panel is a floating tile) */
+.workspace-tabs {
+    border: var(--hypr-gap) solid transparent !important; 
+    background-clip: padding-box !important; 
+    
+    /* Auto-calculate perfect corner rounding */
+    border-radius: calc(var(--hypr-radius) + var(--hypr-gap)) !important; 
+    background-color: var(--background-primary) !important;
+    overflow: hidden !important;
+}
+
+/* Sidebars (left/right) - Fully detached tiles, no flat edges */
+.workspace-split.mod-left-split .workspace-tabs,
+.workspace-split.mod-right-split .workspace-tabs {
+    background-color: var(--hypr-secondary-dark) !important;
+}
+
+/* 4. LEFT RIBBON - Standalone, fully rounded tile */
+.workspace-ribbon.mod-left {
+    border: var(--hypr-gap) solid transparent !important;
+    background-clip: padding-box !important;
+    
+    border-radius: calc(var(--hypr-radius) + var(--hypr-gap)) !important; 
+    background-color: var(--hypr-secondary-dark) !important;
+}
+
+/* Remove native ribbon borders/shadows */
+.workspace-ribbon.mod-left::before,
+.workspace-ribbon.mod-left::after {
+    display: none !important;
+}
+
+/* 5. INNER COSMETICS (Clean up UI clutter) */
+.workspace-tab-header-container {
+    background: transparent !important;
+    border: none !important;
+}
+.titlebar-button-container {
+    display: none !important;
+}
