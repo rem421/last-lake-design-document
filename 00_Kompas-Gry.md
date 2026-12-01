@@ -46,11 +46,9 @@ Poziom wody spada ->
 - Nie robimy ogromnego otwartego świata — cała akcja kręci się wokół **jednego głębokiego jeziora**, **Ancient Data Centre** i otaczającej strefy.
 - Nie robimy ciężkiej, przegadanej fabuły w cutscenkach — historia wynika ze środowiska, znalezisk na dnie i komunikatów providera/serwerowni.
 
-## Klimat i kontrast
+## Klimat i stylistyka
 
-- **Początek:** lekki, głupkowaty co-op (wiaderka, paka ciężarówki, „robimy biznes na opuszczonej serwerowni”).
-- **Środek:** przemysłowa satysfakcja + narastający niepokój (pierwsze dziwne znaleziska na dnie, coraz bardziej agresywne mutacje roślin i zwierząt).
-- **Finał:** pełny *eldritch / sci-fi* twist na samym dnie zbiornika i obrona przed skrajnie zmutowaną naturą.
+*Do uzupełnienia (szczegóły w [Art i Audio](04_Art-i-Audio/_Indeks-Art-Audio.md)).*
 
 ## Powiązane dokumenty
 

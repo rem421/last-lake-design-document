@@ -20,11 +20,10 @@ To główna nagroda za wypompowywanie wody i serce tajemnicy gry. Zamiast otwier
 ## Jak działa (konkrety)
 
 1. **Dynamiczny poziom lustra wody:** Każda dostarczona porcja wody do Data Centre obniża poziom zbiornika (płynnie albo z wyraźnymi progami odsłaniającymi kolejne półki/warstwy dna).
-2. **Warstwowa budowa jeziora:** Zbiornik ma nietypową, bardzo głęboką strukturę (skarpy, zatopione półki, jaskinie, sztuczne struktury na dnie) — opis szczegółowy w [Zbiornik-i-Tajemnica-Dna.md](../03_Swiat-i-Fabula/Zbiornik-i-Tajemnica-Dna.md).
+2. **Warstwowa budowa jeziora:** Zbiornik jest bardzo głęboki i odsłania kolejne poziomy — opis warstw w [Zbiornik-i-Tajemnica-Dna.md](../03_Swiat-i-Fabula/Zbiornik-i-Tajemnica-Dna.md).
 3. **Mechanika „znajdź igłę w stogu siana”:**
-   - Na odsłoniętym, pełnym mułu, śmieci, wraków i dziwnych formacji dnie ukryte są konkretne obiekty/poszlaki („igły”).
-   - Nie są oznaczone wielkim neonowym znacznikiem z HUD-a — gracze muszą przeszukiwać teren, obserwować anomalie, ewentualnie używać prostych narzędzi (latarka, wykrywacz, łopata do odkopania).
-   - Znaleziska zabiera się z powrotem (np. na pakę ciężarówki albo do tablicy/terminala w Data Centre), gdzie powoli układają się w jedną spójną historię finałową.
+   - Na odsłoniętym dnie ukryte są konkretne obiekty/tajemnice („igły”), które gracze muszą odnaleźć w terenie.
+   - Im głębiej schodzi poziom wody, tym głębsze tajemnice się pojawiają — na końcu układają się w jedną całość.
 
 ## Czego NIE robimy w MVP
 
