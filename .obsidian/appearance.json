@@ -1,12 +1,15 @@
 {
-  "theme": "obsidian",
+  "accentColor": "#3b344b",
   "cssTheme": "Cupertino",
+  "enabledCssSnippets": [
+    "encore-fix",
+    "ryoku-colors",
+    "zen-sidebar",
+    "ryoku"
+  ],
+  "monospaceFontFamily": "",
+  "nativeMenus": true,
   "showRibbon": false,
   "showViewHeader": false,
-  "nativeMenus": true,
-  "accentColor": "#3b344b",
-  "enabledCssSnippets": [
-    "encore-fix"
-  ],
-  "monospaceFontFamily": ""
+  "theme": "obsidian"
 }

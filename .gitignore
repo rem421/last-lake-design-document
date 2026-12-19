@@ -17,3 +17,6 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# Auto-generowane snippety kolorów Ryoku
+.obsidian/snippets/ryoku*.css

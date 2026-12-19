@@ -17,12 +17,13 @@ Bardzo głębokie jezioro — rzadka sprawa — które wraz ze stopniowym wypomp
 
 ## Warstwy głębokości (do wypełnienia)
 
-| Warstwa | Zakres ubytku wody | Opis warstwy | Tajemnice / znaleziska („igły”) |
-| --- | --- | --- | --- |
-| **Warstwa 1** | 0% – 25% | | |
-| **Warstwa 2** | 25% – 50% | | |
-| **Warstwa 3** | 50% – 75% | | |
-| **Warstwa 4 (Dno)** | 75% – 100% | | |
+| Warstwa             | Zakres ubytku wody | Opis warstwy | Tajemnice / znaleziska („igły”) |
+| ------------------- | ------------------ | ------------ | ------------------------------- |
+| **Warstwa 1**       | 0% – 25%           |              |                                 |
+| **Warstwa 2**       | 25% – 50%          |              |                                 |
+| **Warstwa 3**       | 50% – 75%          |              |                                 |
+| **Warstwa 4 (Dno)** | 75% – 100%         |              |                                 |
+|                     |                    |              |                                 |
 
 ## Jak elementy układają się w całość (Finał)
 

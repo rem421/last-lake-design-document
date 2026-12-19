@@ -1,0 +1,43 @@
+/* Zen Browser Look — płaski, bezramkowy sidebar wtopiony w tło okna
+ * Zdejmuje osobny „wypukły” kafelek z sidebara (encore-fix.css),
+ * zostawiając główną notatkę jako jedyną zaokrągloną kartę — jak w Zen Browser.
+ * Przełącz w: Settings → Appearance → CSS snippets → zen-sidebar
+ */
+
+/* Płaski, bezramkowy sidebar (lewy i prawy) wtopiony bezpośrednio w ramę okna */
+body:not(.is-mobile) .workspace-split.mod-left-split .workspace-tabs,
+body:not(.is-mobile) .workspace-split.mod-right-split .workspace-tabs,
+body:not(.is-mobile) .workspace-ribbon.mod-left {
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Zero dodatkowych ramek/cieni w środku sidebara */
+body:not(.is-mobile) .workspace-split.mod-left-split,
+body:not(.is-mobile) .workspace-split.mod-right-split,
+body:not(.is-mobile) .mod-sidedock .workspace-leaf,
+body:not(.is-mobile) .mod-sidedock .workspace-leaf-content {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Czyste, subtelne odstępy przy krawędzi okna bez „pudełka” wokół listy plików */
+body:not(.is-mobile) .workspace-split.mod-left-split .workspace-tab-header-container {
+  padding-inline: 8px;
+}
+
+/* Główna karta notatki zostaje jedynym czystym zaokrąglonym panelem (styl Zen) */
+body:not(.is-mobile) .workspace-split.mod-root .workspace-tabs {
+  border-radius: var(--hypr-radius, 11px) !important;
+  box-shadow: none !important;
+}
+
+/* Ukryty separator między sidebarem a notatką (pojawia się dopiero przy przeciąganiu) */
+body:not(.is-mobile) .mod-sidedock > .workspace-leaf-resize-handle:not(:active) {
+  background: transparent !important;
+  border-color: transparent !important;
+}
